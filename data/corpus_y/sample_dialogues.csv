@@ -1,0 +1,7 @@
+dialogue_id,turn,speaker,utterance,style
+d1,1,speaker_a,"Let's start by reviewing the baseline results.",directive
+d1,2,speaker_b,"Sure, the accuracy was around 78%.",informative
+d1,3,speaker_a,"That's lower than expected. What features did you use?",analytical
+d1,4,speaker_b,"Just unigrams. I think adding bigrams would help.",suggestive
+d2,1,speaker_c,"I read a paper that uses attention mechanisms for this.",informative
+d2,2,speaker_a,"Interesting. Can you share the reference?",clarifying

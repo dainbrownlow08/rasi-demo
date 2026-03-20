@@ -1,0 +1,6 @@
+id,utterance,style,speaker
+1,"I think we should consider the alternative approach.",analytical,speaker_a
+2,"That's awesome! Let's definitely do that!",enthusiastic,speaker_b
+3,"Could you elaborate on what you mean by that?",clarifying,speaker_a
+4,"Honestly I'm not sure this is the right direction.",hesitant,speaker_c
+5,"Based on the data we reviewed last week, option B outperforms.",analytical,speaker_a
